@@ -20,7 +20,7 @@ body {
   gap: 1.5rem;
 }
 
-.counter h1 {
+.counter h1,h2 {
   color: #3d290f;
   font-size: 42px;
 }
@@ -31,15 +31,11 @@ body {
   align-items: center;
   flex-direction: column;
   gap: 1.5rem;
-  border: 2px solid rgba(255, 255, 255, 0.1);
-  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.212);
+  background: rgba(255, 255, 255, 0.212);
   backdrop-filter: blur(10px);
   padding: 15px 0px;
   border-radius: 20px;
-}
-
-h2 {
-  font-size: 42px;
 }
 
 .btns {
@@ -54,6 +50,7 @@ h2 {
   height: 40px;
   border-radius: 50px;
   font-size: 20px;
+  transition: all 0.3s ease;
 }
 
 .increment {
@@ -72,4 +69,18 @@ h2 {
   color: white;
   background-color: goldenrod;
   border: none;
+}
+
+.increment:active{
+  background-color:rgb(0, 112, 0);
+  transform: scale(1.1);
+
+}
+.decrement:active{
+  background: rgb(213, 0, 0);
+  transform: scale(1.1);
+}
+.reset:active{
+  background-color: rgb(194, 147, 27);
+  transform: scale(1.1);
 }
