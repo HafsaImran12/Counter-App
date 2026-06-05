@@ -36,12 +36,10 @@ Counter-App/
 - Variables and Conditions
 - Updating Content Dynamically
 
-## 🙏 Acknowledgments
-
-Special thanks to my teachers and mentors for their continuous guidance and support throughout my learning journey.
-
 ## 📧 Contact
 
 Feel free to connect with me on LinkedIn and explore my other projects.
+
+## Made by Hafsa Imran (Frontend Developer)
 
 ⭐ If you found this project helpful, don't forget to star the repository!
