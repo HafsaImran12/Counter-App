@@ -40,6 +40,6 @@ Counter-App/
 
 Feel free to connect with me on LinkedIn and explore my other projects.
 
-## Made by Hafsa Imran (Frontend Developer)
+*Made by Hafsa Imran (Frontend Developer)*
 
 ⭐ If you found this project helpful, don't forget to star the repository!
